@@ -3,15 +3,9 @@ import AboutSection from "./_components/about";
 import ProjectSection from "./_components/project";
 import SkillSection from "./_components/skill";
 import ContactSection from "./_components/contact";
-import { getProfile, getProjects, getSkills } from "@/db/queries";
+import { profile, projects, skills } from "@/data";
 
-export default async function Portfolio() {
-  const [profile, projects, skills] = await Promise.all([
-    getProfile(),
-    getProjects(),
-    getSkills(),
-  ]);
-
+export default function Portfolio() {
   return (
     <>
       <HeroSection profile={profile} projectCount={projects.length} />
