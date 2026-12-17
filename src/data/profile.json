@@ -1,0 +1,19 @@
+{
+  "fname": "Arvel",
+  "lastname": "Francisco",
+  "experience": "02",
+  "webDevInterestYear": "2020",
+  "position": "Full Stack Engineer",
+  "isAvailable": false,
+  "email": "franciscoarvel123@gmail.com",
+  "country": "Philippines",
+  "province": "Cebu City",
+  "city": "Toledo City",
+  "fullLocation": "Toledo City, Philippines",
+  "github": "https://github.com/arvelfranciso0",
+  "linkedin": "https://www.linkedin.com/in/arvel-francisco/",
+  "x": "https://x.com/arvelfranc66681?s=21",
+  "fb": "",
+  "passion": ["Coding", "Clean Code"],
+  "status": "Building"
+}

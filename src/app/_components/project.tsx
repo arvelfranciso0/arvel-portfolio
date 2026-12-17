@@ -108,7 +108,7 @@ export default function ProjectSection({ projects }: { projects: Project[] }) {
       >
         {projects.map((project, index) => (
           <Reveal
-            key={project.id}
+            key={project.title}
             delay={Math.min(index * 0.08, 0.32)}
             className="h-full"
           >

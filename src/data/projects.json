@@ -1,0 +1,72 @@
+[
+  {
+    "title": "Pickle Reserve",
+    "description": "Pickle Reserve is a multi-tenant SaaS platform where pickleball venues run their own branded booking sites players book courts, Open Play, and tournaments, while owners manage everything from one admin dashboard.",
+    "initials": "PR",
+    "image": "/projects/pickle-reserve.png",
+    "tags": ["TypeScript", "Next.js", "Tailwind CSS", "PostgreSQL"],
+    "previewLink": "https://pickle-reserve.com/",
+    "placeholderIcon": null,
+    "placeholderLabel": "Personal"
+  },
+  {
+    "title": "Toolet",
+    "description": "Developer utilities that run entirely in the browser.",
+    "initials": "DK",
+    "image": "/projects/toolet.png",
+    "tags": ["TypeScript", "Next.js", "Tailwind CSS", "React Flow", "Shadcn"],
+    "previewLink": "https://toolet.netlify.app/",
+    "placeholderIcon": null,
+    "placeholderLabel": null
+  },
+  {
+    "title": "Lumen",
+    "description": "A presentation tool for worship teams.",
+    "initials": "LM",
+    "image": "/lumen-logo-1.png",
+    "tags": ["Next.js", "Electron", "SQLite"],
+    "previewLink": "https://lumen-worship.netlify.app/",
+    "placeholderIcon": null,
+    "placeholderLabel": null
+  },
+  {
+    "title": "Spendr",
+    "description": "Simple expenses tracker web application.",
+    "initials": "SP",
+    "image": "/spendr-logo.png",
+    "tags": [],
+    "previewLink": "https://spendr-track.netlify.app/",
+    "placeholderIcon": null,
+    "placeholderLabel": null
+  },
+  {
+    "title": "Hybrid CMS",
+    "description": "AI-driven CMS generating SEO strategies, personas, content, and banners via OpenAI and Perplexity.",
+    "initials": "HC",
+    "image": null,
+    "tags": ["FastAPI", "Python", "OpenAI", "CakePHP", "MySQL", "Perplexity AI", "JavaScript", "SEO"],
+    "previewLink": null,
+    "placeholderIcon": "Sparkles",
+    "placeholderLabel": "Client Project"
+  },
+  {
+    "title": "Suggested Keyword",
+    "description": "REST API for Japan-localized autocomplete and keyword classification with batch processing.",
+    "initials": "SK",
+    "image": null,
+    "tags": ["Node.js", "Express", "MySQL", "REST API", "SEO"],
+    "previewLink": null,
+    "placeholderIcon": "Server",
+    "placeholderLabel": "Client Project"
+  },
+  {
+    "title": "GOAT",
+    "description": "Migrated a legacy VB.NET app to a Next.js frontend with a Laravel API.",
+    "initials": "GT",
+    "image": null,
+    "tags": ["Laravel", "Next.js"],
+    "previewLink": null,
+    "placeholderIcon": "RefreshCw",
+    "placeholderLabel": "Client Project"
+  }
+]
